@@ -110,3 +110,9 @@ B.Tech CSE DS Student
 This project demonstrates how Machine Learning can effectively identify fraudulent transactions and improve financial security.
 
 ---
+
+## Research scope and reproducibility
+
+The notebook explores fraud classification on imbalanced transaction data. Accuracy alone can conceal poor fraud detection. Review precision, recall and the precision-recall curve on a held-out set.
+
+Open `CreditCardFraudDetection.ipynb` in Jupyter. Check the notebook's data loading paths and use the sample CSV only where its schema matches.
